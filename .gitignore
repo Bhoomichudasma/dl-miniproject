@@ -1,0 +1,17 @@
+__pycache__/
+.venv/
+venv/
+env/
+.pytest_cache/
+.streamlit/
+checkpoints/
+outputs/
+*.pth
+*.pt
+*.png
+*.jpg
+*.jpeg
+*.gif
+dataset/*/*.zip
+dataset/*/*.tar
+dataset/*/*.rar

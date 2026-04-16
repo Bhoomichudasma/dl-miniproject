@@ -1,0 +1,13 @@
+torch
+torchvision
+streamlit
+diffusers
+transformers
+accelerate
+safetensors
+numpy
+pandas
+pillow
+tqdm
+matplotlib
+icrawler
